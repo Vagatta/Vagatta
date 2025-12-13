@@ -45,23 +45,6 @@ Throughout my career, I have played a key role in the creation of **robust and s
 
 ---
 
-## 📂 Proyectos destacados
-
-<!--
-Sustituye estos ejemplos por tus repos reales
--->
-
-- **Proyecto 1** – Descripción breve de lo que hace el proyecto y qué tecnologías usa.  
-  👉 [`repo-en-github`](https://github.com/Vagatta/tu-repo-1)
-
-- **Proyecto 2** – Otra descripción breve para mostrar tus mejores trabajos.  
-  👉 [`repo-en-github`](https://github.com/Vagatta/tu-repo-2)
-
-- **Proyecto 3** – Añade aquí más proyectos interesantes.  
-  👉 [`repo-en-github`](https://github.com/Vagatta/tu-repo-3)
-
----
-
 ## 📫 Contacto
 
 - ✉️ **Email:** [diego.sanmiguel.delpozo1314@gmail.com](mailto:diego.sanmiguel.delpozo1314@gmail.com)  
