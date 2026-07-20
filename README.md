@@ -15,21 +15,19 @@
 
 ---
 
-## 🧑‍💻 Sobre mí
+## Sobre mí
 
-Programador web con más de **3 años de experiencia** desarrollando proyectos **Full Stack**.  
-Me considero una persona dinámica, apasionada por la tecnología y la innovación.  
-A lo largo de mi carrera, he desempeñado un papel clave en la creación de aplicaciones web **robustas y escalables**, trabajando con eficiencia tanto en el **frontend** como en el **backend**.
+Desarrollador Full Stack con más de 4 años de experiencia en el desarrollo de aplicaciones web y software empresarial. Especializado en PHP, JavaScript y bases de datos relacionales, con experiencia en el diseño de CRMs personalizados, automatización de procesos y desarrollo de soluciones internas para empresas.
+Actualmente trabajo integrando Inteligencia Artificial, automatizaciones y nuevas tecnologías para mejorar la productividad y optimizar procesos de negocio.
 
-## 🧑‍💻 About me
+## About me
 
-Web developer with over **3 years of experience** developing **Full Stack** projects.  
-I consider myself a dynamic person, passionate about technology and innovation.  
-Throughout my career, I have played a key role in the creation of **robust and scalable** web applications, working efficiently on both the **frontend** and **backend**.
+Full Stack Developer with over 4 years of experience in web application and business software development. Specialized in PHP, JavaScript, and relational databases, with experience designing custom CRM systems, process automation, and developing internal business solutions.
 
+Currently focused on integrating Artificial Intelligence (AI), automation, and emerging technologies to improve productivity and optimize business processes.
 ---
 
-## 🛠️ Habilidades
+## Habilidades
 
 <div align="center">
 
@@ -45,14 +43,14 @@ Throughout my career, I have played a key role in the creation of **robust and s
 
 ---
 
-## 📫 Contacto
+## Contacto
 
-- ✉️ **Email:** [diego.sanmiguel.delpozo1314@gmail.com](mailto:diego.sanmiguel.delpozo1314@gmail.com)  
-- 🔗 **LinkedIn:** [Diego San Miguel](https://es.linkedin.com/in/diego-san-miguel-39b8202b8)  
-- 🐙 **GitHub:** [github.com/Vagatta](https://github.com/Vagatta)
+- **Email:** [diego.sanmiguel.delpozo1314@gmail.com](mailto:diego.sanmiguel.delpozo1314@gmail.com)  
+- **LinkedIn:** [Diego San Miguel](https://es.linkedin.com/in/diego-san-miguel-39b8202b8)  
+- **GitHub:** [github.com/Vagatta](https://github.com/Vagatta)
 
 ---
 
 <p align="center">
-  © Diego San Miguel Del Pozo · Portafolio
+  Diego San Miguel Del Pozo
 </p>
