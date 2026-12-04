@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Diego San Miguel — desarrollo web para negocios</title>
+  <desc id="desc">Banner de portfolio con el nombre de Diego San Miguel y una ilustración abstracta de sistemas web conectados.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111713"/>
+      <stop offset="1" stop-color="#19231d"/>
+    </linearGradient>
+    <radialGradient id="ambient" cx="83%" cy="43%" r="60%">
+      <stop offset="0" stop-color="#315b40" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#315b40" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#77867a" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#background)"/>
+  <rect width="1280" height="320" fill="url(#ambient)"/>
+  <rect width="1280" height="320" fill="url(#grid)"/>
+  <path d="M0 286H1280" stroke="#9fc8a7" stroke-opacity=".22"/>
+  <rect x="0" y="285" width="316" height="2" fill="#9fd3a7"/>
+
+  <g font-family="Avenir Next, Segoe UI, sans-serif">
+    <text x="84" y="67" fill="#9fd3a7" font-size="12" font-weight="600" letter-spacing="3.2">DEVELOPER PORTFOLIO</text>
+    <text x="84" y="151" fill="#f1f4ef" font-size="58" font-weight="650" letter-spacing="-2.4">DIEGO</text>
+    <text x="84" y="211" fill="#f1f4ef" font-size="58" font-weight="650" letter-spacing="-2.4">SAN MIGUEL</text>
+    <text x="87" y="250" fill="#c5d0c6" font-size="17" font-weight="450" letter-spacing=".15">WEB PARA NEGOCIOS · DESARROLLO FULL-STACK</text>
+    <text x="87" y="273" fill="#87958a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1.7">FULL-STACK / BACKEND / AUTOMATIZACIÓN</text>
+  </g>
+
+  <g transform="translate(740 42)">
+    <rect x="0" y="0" width="452" height="226" rx="14" fill="#121a15" fill-opacity=".82" stroke="#596b5d" stroke-opacity=".62"/>
+    <path d="M0 46H452" stroke="#526456" stroke-opacity=".55"/>
+    <circle cx="24" cy="23" r="4" fill="#829588"/>
+    <circle cx="42" cy="23" r="4" fill="#829588" fill-opacity=".58"/>
+    <circle cx="60" cy="23" r="4" fill="#829588" fill-opacity=".34"/>
+    <text x="85" y="27" fill="#9eada1" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5">BUSINESS / WEB / SYSTEMS</text>
+
+    <rect x="24" y="70" width="174" height="128" rx="8" fill="#1b2820" stroke="#415446"/>
+    <rect x="40" y="87" width="58" height="5" rx="2.5" fill="#a7d8ac"/>
+    <rect x="40" y="102" width="122" height="3" rx="1.5" fill="#748578" fill-opacity=".7"/>
+    <rect x="40" y="112" width="96" height="3" rx="1.5" fill="#748578" fill-opacity=".46"/>
+    <rect x="40" y="132" width="143" height="49" rx="4" fill="#26372b"/>
+    <path d="M52 164L74 149L94 158L117 140L139 152L159 143L173 151" fill="none" stroke="#a7d8ac" stroke-width="2"/>
+    <circle cx="74" cy="149" r="3" fill="#a7d8ac"/>
+    <circle cx="117" cy="140" r="3" fill="#a7d8ac"/>
+    <circle cx="159" cy="143" r="3" fill="#a7d8ac"/>
+
+    <path d="M199 134H229M229 134V96M229 134V174M229 96H253M229 174H253" fill="none" stroke="#7fa88a" stroke-opacity=".82" stroke-width="1.5"/>
+    <circle cx="229" cy="134" r="4" fill="#9fd3a7"/>
+
+    <rect x="253" y="70" width="174" height="54" rx="8" fill="#1b2820" stroke="#415446"/>
+    <circle cx="274" cy="97" r="8" fill="#9fd3a7" fill-opacity=".18" stroke="#9fd3a7"/>
+    <path d="M271 97H277M274 94V100" stroke="#b4dfb9" stroke-width="1.3"/>
+    <text x="291" y="93" fill="#dce6dc" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1">PRODUCT</text>
+    <text x="291" y="108" fill="#829487" font-family="Consolas, Menlo, monospace" font-size="9">clear, useful, built to last</text>
+
+    <rect x="253" y="144" width="174" height="54" rx="8" fill="#1b2820" stroke="#415446"/>
+    <circle cx="274" cy="171" r="8" fill="#9fd3a7" fill-opacity=".18" stroke="#9fd3a7"/>
+    <path d="M270 171H278M274 167V175" stroke="#b4dfb9" stroke-width="1.3"/>
+    <text x="291" y="167" fill="#dce6dc" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1">AUTOMATION</text>
+    <text x="291" y="182" fill="#829487" font-family="Consolas, Menlo, monospace" font-size="9">less friction, better flow</text>
+  </g>
+</svg>
