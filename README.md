@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Banner de Diego San Miguel: desarrollo web para negocios, sistemas y automatización.">
+  <img src="assets/profile-banner-v2.svg" width="100%" alt="Banner de Diego San Miguel: desarrollo web para negocios, sistemas y automatización.">
 </p>
 
 <h1 align="center">Desarrollo web para negocios</h1>
