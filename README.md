@@ -1,56 +1,45 @@
-<h1 align="center">Diego San Miguel Del Pozo</h1>
-
 <p align="center">
-  Desarrollador Web · Backend · Full‑stack
+  <img src="assets/profile-banner.svg" width="100%" alt="Banner de Diego San Miguel: desarrollo web para negocios, sistemas y automatización.">
 </p>
 
-<p align="center">
-  <a href="https://github.com/Vagatta" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Vagatta-18181b?style=for-the-badge&logo=github" alt="GitHub Vagatta">
-  </a>
-  <a href="https://es.linkedin.com/in/diego-san-miguel-39b8202b8" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Diego%20San%20Miguel-0a66c2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-</p>
+<h1 align="center">Desarrollo web para negocios</h1>
 
----
+<p align="center">
+  <a href="https://github.com/Vagatta">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://es.linkedin.com/in/diego-san-miguel-39b8202b8">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:diego.sanmiguel.delpozo1314@gmail.com">Email</a>
+</p>
 
 ## Sobre mí
 
-Desarrollador Full Stack con más de 4 años de experiencia en el desarrollo de aplicaciones web y software empresarial. Especializado en PHP, JavaScript y bases de datos relacionales, con experiencia en el diseño de CRMs personalizados, automatización de procesos y desarrollo de soluciones internas para empresas.
-Actualmente trabajo integrando Inteligencia Artificial, automatizaciones y nuevas tecnologías para mejorar la productividad y optimizar procesos de negocio.
+Soy desarrollador web full-stack con más de 4 años de experiencia en aplicaciones web y software empresarial. Gestiono de forma autónoma la creación de páginas web para negocios y desarrollo soluciones internas, CRMs a medida y automatizaciones de procesos. Trabajo principalmente con PHP, JavaScript y bases de datos relacionales; actualmente también exploro cómo integrar inteligencia artificial en flujos de trabajo reales.
 
 ## About me
 
-Full Stack Developer with over 4 years of experience in web application and business software development. Specialized in PHP, JavaScript, and relational databases, with experience designing custom CRM systems, process automation, and developing internal business solutions.
+I'm a full-stack web developer with 4+ years of experience building web applications and business software. I independently manage website projects for businesses and build internal tools, custom CRMs, and process automations. I mainly work with PHP, JavaScript, and relational databases, and I'm currently exploring practical ways to bring AI into real workflows.
 
-Currently focused on integrating Artificial Intelligence (AI), automation, and emerging technologies to improve productivity and optimize business processes.
----
+## Proyectos destacados
 
-## Habilidades
+### [Taskboard v2](https://github.com/Vagatta/taskboard_v2)
 
-<div align="center">
+Sistema colaborativo para organizar espacios de trabajo, proyectos y tareas. Incluye vistas de lista, Kanban y secciones, asignaciones y notificaciones en tiempo real.
 
-<img src="https://img.shields.io/badge/PHP-777bb3?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-facc15?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/MySQL-2563eb?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-0ea5e9?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-f97316?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+`React` · `Supabase` · `Tailwind CSS`
 
-</div>
+### [Google Maps Business Scraper](https://github.com/Vagatta/bot_scraping)
 
----
+Automatización en Python para localizar negocios sin sitio web y exportar registros comerciales a Excel. El proyecto separa la búsqueda, el procesamiento y la exportación en módulos, e incorpora validación e historial para evitar duplicados.
 
-## Contacto
+`Python` · `Playwright` · `Excel`
 
-- **Email:** [diego.sanmiguel.delpozo1314@gmail.com](mailto:diego.sanmiguel.delpozo1314@gmail.com)  
-- **LinkedIn:** [Diego San Miguel](https://es.linkedin.com/in/diego-san-miguel-39b8202b8)  
-- **GitHub:** [github.com/Vagatta](https://github.com/Vagatta)
+### [KuchenLock](https://github.com/Vagatta/kuchenlock)
 
----
+Gestor local de contraseñas para Windows con aplicación de escritorio y extensión de Chrome para guardar y autocompletar credenciales.
 
-<p align="center">
-  Diego San Miguel Del Pozo
-</p>
+`Python` · `Flask` · `JavaScript` · `Chrome Extension`
+
+## Tecnologías
+
+`PHP` · `JavaScript` · `Python` · `React` · `Astro` · `MySQL` · `Supabase` · `HTML` · `CSS`
