@@ -14,11 +14,11 @@
 
 ## Sobre mí
 
-Soy desarrollador web full-stack con más de 4 años de experiencia en aplicaciones web y software empresarial. Gestiono de forma autónoma la creación de páginas web para negocios y desarrollo soluciones internas, CRMs a medida y automatizaciones de procesos. Trabajo principalmente con PHP, JavaScript y bases de datos relacionales; actualmente también exploro cómo integrar inteligencia artificial en flujos de trabajo reales.
+Soy desarrollador web full-stack con más de 4 años de experiencia en aplicaciones web y software empresarial. Gestiono de forma autónoma proyectos web para negocios y desarrollo soluciones internas, CRMs a medida y automatizaciones de procesos. También implemento y gestiono un sistema de automatizaciones con IA integrado en los sistemas internos de la empresa, manteniendo y mejorando sus flujos. Utilizo IA para automatizar tareas y apoyar la generación de código. Trabajo principalmente con PHP, JavaScript y bases de datos relacionales.
 
 ## About me
 
-I'm a full-stack web developer with 4+ years of experience building web applications and business software. I independently manage website projects for businesses and build internal tools, custom CRMs, and process automations. I mainly work with PHP, JavaScript, and relational databases, and I'm currently exploring practical ways to bring AI into real workflows.
+I'm a full-stack web developer with 4+ years of experience building web applications and business software. I independently manage website projects for businesses and build internal tools, custom CRMs, and process automations. I also implement and manage an AI automation system integrated with the company's internal systems, maintaining and improving its workflows. I use AI to automate tasks and assist with code generation. My main tools are PHP, JavaScript, and relational databases.
 
 ## Proyectos destacados
 
