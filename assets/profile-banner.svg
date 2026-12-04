@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
-  <title id="title">Diego San Miguel — desarrollo web para negocios</title>
-  <desc id="desc">Banner de portfolio con el nombre de Diego San Miguel y una ilustración abstracta de sistemas web conectados.</desc>
+  <title id="title">Diego San Miguel — desarrollo full-stack y web para negocios</title>
+  <desc id="desc">Banner de Diego San Miguel, desarrollador full-stack enfocado en crear soluciones web para negocios y automatización.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#111713"/>
@@ -22,10 +22,9 @@
   <rect x="0" y="285" width="316" height="2" fill="#9fd3a7"/>
 
   <g font-family="Avenir Next, Segoe UI, sans-serif">
-    <text x="84" y="67" fill="#9fd3a7" font-size="12" font-weight="600" letter-spacing="3.2">DEVELOPER PORTFOLIO</text>
     <text x="84" y="151" fill="#f1f4ef" font-size="58" font-weight="650" letter-spacing="-2.4">DIEGO</text>
     <text x="84" y="211" fill="#f1f4ef" font-size="58" font-weight="650" letter-spacing="-2.4">SAN MIGUEL</text>
-    <text x="87" y="250" fill="#c5d0c6" font-size="17" font-weight="450" letter-spacing=".15">WEB PARA NEGOCIOS · DESARROLLO FULL-STACK</text>
+    <text x="87" y="250" fill="#c5d0c6" font-size="17" font-weight="450" letter-spacing=".15">DESARROLLO FULL-STACK · WEB PARA NEGOCIOS</text>
     <text x="87" y="273" fill="#87958a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="1.7">FULL-STACK / BACKEND / AUTOMATIZACIÓN</text>
   </g>
 
